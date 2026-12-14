@@ -14,4 +14,4 @@ This is my first GitHub project.
 - Simple design
 
 ## Author
-om ahir
+om ahire
